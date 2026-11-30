@@ -2,7 +2,7 @@
  "version": "1.1",
  "status": "final",
  "fingerprint": "840204308bf393b648de2e8ee616807ab059178cbc5d5c3d17c61a756302b380",
- "date": "2026-11-23",
+ "date": "2026-11-30",
  "passed": false,
  "page_line": "A source has changed since this version was read. A new version follows.",
  "page_lines": [
@@ -37,7 +37,13 @@
     "F3.5: not found word for word in AX (A source has changed since this version was read. A new version follows.); the source reads: The α-flow runs around the held break - +α leakage outward as actualisation (records being written), -α replenishment back as defragmentation (records releasing their structure into potential), balanced at every AS-instant, net zero. α is the symbol; its value, one part"
    ],
    "sources_changed_since_snapshot": [
+    "AP02",
+    "AP31",
+    "AP32",
     "AP32N",
+    "AP33",
+    "AP38",
+    "AP39",
     "AX",
     "IN17",
     "IN23",
