@@ -2,7 +2,7 @@
  "version": "1.1",
  "status": "final",
  "fingerprint": "840204308bf393b648de2e8ee616807ab059178cbc5d5c3d17c61a756302b380",
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "passed": false,
  "page_line": "A source has changed since this version was read. A new version follows.",
  "page_lines": [
@@ -18,7 +18,7 @@
  ],
  "registry": {
   "floor_reads": "v5.41",
-  "live": "v5.41"
+  "live": "v5.45"
  },
  "root_changed": false,
  "checks": [
@@ -53,7 +53,9 @@
   {
    "check": "every key, against the registry the floor was made from, v5.41",
    "ok": true,
-   "notes": [],
+   "notes": [
+    "The registry's version has moved from v5.41 to v5.45; no keyed switch's row or status changed. The next version of the floor takes the new number."
+   ],
    "later_dated_additions": []
   },
   {
