@@ -2,23 +2,41 @@
  "version": "1.1",
  "status": "final",
  "fingerprint": "840204308bf393b648de2e8ee616807ab059178cbc5d5c3d17c61a756302b380",
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "passed": false,
  "page_line": "A source has changed since this version was read. A new version follows.",
  "page_lines": [
   {
    "line": "A source has changed since this version was read. A new version follows.",
    "named": [
-    "F3.5"
+    "F3.5",
+    "F6.12",
+    "F6.15",
+    "F6.16",
+    "F6.19",
+    "F6.4",
+    "F6.6",
+    "KS-BAR.9",
+    "KS-COUP.1",
+    "KS-ID.1"
    ]
   }
  ],
  "named": [
-  "F3.5"
+  "F3.5",
+  "F6.12",
+  "F6.15",
+  "F6.16",
+  "F6.19",
+  "F6.4",
+  "F6.6",
+  "KS-BAR.9",
+  "KS-COUP.1",
+  "KS-ID.1"
  ],
  "registry": {
   "floor_reads": "v5.41",
-  "live": "v5.47"
+  "live": "v5.57"
  },
  "root_changed": false,
  "checks": [
@@ -34,7 +52,13 @@
    "check": "every extract, against its source",
    "ok": false,
    "notes": [
-    "F3.5: not found word for word in AX (A source has changed since this version was read. A new version follows.); the source reads: The α-flow runs around the held break - +α leakage outward as actualisation (records being written), -α replenishment back as defragmentation (records releasing their structure into potential), balanced at every AS-instant, net zero. α is the symbol; its value, one part"
+    "F3.5: not found word for word in AX (A source has changed since this version was read. A new version follows.); the source reads: The α-flow runs around the held break - +α leakage outward as actualisation (records being written), -α replenishment back as defragmentation (records releasing their structure into potential), balanced at every AS-instant, net zero. α is the symbol; its value, one part",
+    "F6.4: not found word for word in OA (A source has changed since this version was read. A new version follows.); the source reads: One man is not reached by this road. He has read every line, understood all of it, and chooses to be cruel anyway - calmly, with his eyes open. He pays at the same rate as everybody else, and he does not mind paying it. He is not outside the result. He is outside the re",
+    "F6.6: not found word for word in OA (A source has changed since this version was read. A new version follows.); the source reads: The one interior is the floor. It follows from one record, and from the break being one. What can be shown against it is registered, and it is ",
+    "F6.12: not found word for word in OA (A source has changed since this version was read. A new version follows.); the source reads: Corridors drift too, so there is no neutral act inside one: every act widens, holds or narrows. Ahead of every n",
+    "F6.15: not found word for word in OA (A source has changed since this version was read. A new version follows.)",
+    "F6.16: not found word for word in OA (A source has changed since this version was read. A new version follows.); the source reads: Cruelty does not become forbidden. Nothing here is called good and not",
+    "F6.19: not found word for word in OA (A source has changed since this version was read. A new version follows.); the source reads: Where the second road would die: Take somebody who took, where he could have given. Take him when the one he took from has stopped giving to him. And take him in a place where everybody who knows him can be asked. Before you look at how it ended, make a list. Which door"
    ],
    "sources_changed_since_snapshot": [
     "AP02",
@@ -52,9 +76,11 @@
   },
   {
    "check": "every key, against the registry the floor was made from, v5.41",
-   "ok": true,
+   "ok": false,
    "notes": [
-    "The registry's version has moved from v5.41 to v5.47; no keyed switch's row or status changed. The next version of the floor takes the new number."
+    "KS-BAR.9: its row or status differs from the snapshot",
+    "KS-COUP.1: its row or status differs from the snapshot",
+    "KS-ID.1: its row or status differs from the snapshot"
    ],
    "later_dated_additions": []
   },
